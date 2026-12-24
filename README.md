@@ -4,8 +4,6 @@
 
 <img src="https://readme-typing-svg.demolab.com?font=Inter&weight=600&size=20&duration=3000&pause=1000&color=0EA5E9&center=true&vCenter=true&width=700&lines=Full-Stack+Engineer;Data+%26+AI+Engineer;Building+useful+things+end+to+end" alt="Full-Stack Engineer, Data and AI Engineer, building useful things end to end" />
 
-**Indonesian engineer in Singapore. NUS Data Science & Analytics. I build full-stack, data, and AI products end to end.**
-
 [Portfolio](https://derren-winata-portfolio.vercel.app) · [LinkedIn](https://www.linkedin.com/in/derren-winata/) · [Email](mailto:wderren17@gmail.com)
 
 </div>
@@ -29,6 +27,9 @@ A browser sumo game for **2 to 4 players** with a server-authoritative 30 Hz sim
 ### [Veil](https://veilchat-zpwdhdhq.manus.space) · P2P encrypted chat
 A browser chat room for **2 to 6 people** with pairwise end-to-end encryption, safety-number verification, replay protection, and an encrypted relay fallback. Production checks covered anonymous rooms, two-network delivery, and CSP. `WebRTC` `Web Crypto` `WebSocket`
 
+### [ViralIQ](https://github.com/darderrdur17/ViralIQ) · leakage-controlled virality prediction
+Top-1% TikTok view prediction from pre-publication metadata only. Beats random by **2.18×** on a held-out month and nulls labels whose stats predate publication instead of guessing at them. `Python` `FastAPI` `DuckDB` `CatBoost`
+
 ## December 2026 build sprint
 
 Seven products built end to end in one session.
@@ -45,7 +46,6 @@ Seven products built end to end in one session.
 
 ## Earlier work
 
-- **[ViralIQ](https://github.com/darderrdur17/ViralIQ)**: top-1% view prediction for TikTok from pre-publication metadata only, with strict leakage controls.
 - **[ApexIQ](https://apexiq-theta.vercel.app)**: F1 telemetry analytics and race forecasting, reported against a baseline the model sometimes loses to.
 - **[TennisIQ](https://tennisiq-self.vercel.app)**: ATP and WTA match forecasting on 118,210 matches with strict temporal cutoffs.
 - **[360 Cogni](https://360cogni.com)**: cognitive health platform for families, from problem definition to live MVP.
